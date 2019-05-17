@@ -90,6 +90,7 @@ Its time to create the new Linked service. Go to Azure Data Factory >> Author >>
 New side menu pops up to select the linked service. Search for ODBC. I know you want to search for PostgreSQL as I did but microsoft is some issue with it. If you have connected using postgresql then you are lucky. I was unable to do it even after 1000 trys.
  ![](https://4.bp.blogspot.com/-obfEPncVizs/XN8nSLzF_MI/AAAAAAAA_ak/U9Wgfdu6drgI7Pwk4duI4ffuCKjz1rc7QCEwYBhgL/s320/16.png)
 
+
 ![](https://4.bp.blogspot.com/-MTENZPup90Y/XN8nS3BvHaI/AAAAAAAA_ag/CsjPO89aLe4pYtIDtXVplAvMPkS7zhdLQCEwYBhgL/s320/17.png)
 
 
