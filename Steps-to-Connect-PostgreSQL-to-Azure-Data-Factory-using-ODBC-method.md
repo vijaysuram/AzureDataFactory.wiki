@@ -59,6 +59,7 @@ Go to connections Tab in the bottom of Author page and click Create New connecti
 
 
 Then,Select Perform data movement option
+
  ![](https://4.bp.blogspot.com/-9BvxHMYjN7E/XN8nVfpVYwI/AAAAAAAA_ak/xX4Wms8n-PMxZ4eeuAhXYe-YWw5PhTK2wCEwYBhgL/s320/9.png)
 
 Next, Select Self-Hosted 
