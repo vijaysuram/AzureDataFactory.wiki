@@ -1,3 +1,4 @@
+(Unable to view images? visit my blog for images - https://azuretechhelp.blogspot.com/2019/05/steps-to-connect-postgresql-to-azure.html)
 
 **Steps  to connect to PostgreSQL database using Azure Data Factory as a Linked Service?**
 I was banging my head to fix this issue and had no proper documentation that could help me. It was throwing the same SSL error again and again when I used source as PostgreSQL option on Data factory. Below is the error for your reference.
